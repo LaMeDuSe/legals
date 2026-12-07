@@ -99,7 +99,7 @@ Toute création de nouveau document autonome doit inclure cette clause ; toute m
 
 ### 7.4 Documents exemptés (héritage ou non-contractuel)
 
-- **Annexes : Conditions Particulières (7 CP), AUP, annexe SLA, liste des sous-traitants** — ces documents font partie intégrante de leur document parent (CGV Cloud, CGV Forfaits ou DPA) et **héritent de plein droit** de sa clause d'indépendance. Ne pas la dupliquer, sauf décision contraire documentée dans le commit.
+- **Annexes : Conditions Particulières (toutes les CP), AUP, annexe SLA, liste des sous-traitants** — ces documents font partie intégrante de leur document parent (CGV Cloud, CGV Forfaits ou DPA) et **héritent de plein droit** de sa clause d'indépendance. Ne pas la dupliquer, sauf décision contraire documentée dans le commit.
 - **Documents d'information non contractuels** : `mentions-legales.md`, `politique-confidentialite.md` — une clause de divisibilité n'y a pas d'objet.
 
 ### 7.5 Contrôle de couverture
