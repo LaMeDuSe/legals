@@ -4,7 +4,7 @@
 
 *Annexe aux Conditions Générales de Vente : Services d'Hébergement*
 
-*Dernière mise à jour : 19 juin 2026*
+*Dernière mise à jour : 23 décembre 2026*
 
 ---
 
@@ -145,4 +145,4 @@ Si l'une quelconque des stipulations du présent DPA était déclarée nulle ou 
 
 *Document établi par LaMeDuSe SAS · SIREN 915 248 579 · 231 rue Saint-Honoré, 75001 Paris.*
 
-*Dernière mise à jour : 6 novembre 2026*
+*Dernière mise à jour : 23 décembre 2026*
