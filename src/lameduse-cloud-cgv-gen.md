@@ -434,7 +434,7 @@ Cette obligation perdure pendant toute la durée du contrat et pendant une duré
 
 ---
 
-## Article 32 : Droit de rétractation (Clients particuliers sous condition dérogatoire)
+## Article 32 : Droit de rétractation et garantie « satisfait ou remboursé » (Clients particuliers sous condition dérogatoire)
 
 32.1. Le présent article ne s'applique qu'aux personnes physiques agissant à des fins personnelles (particuliers) admises à souscrire dans le cadre d'une condition dérogatoire expresse et écrite, conformément à l'article 2 des présentes. Pour ces Clients, conformément à l'article L221-18 du Code de la consommation, le Client dispose en principe d'un délai de **quatorze (14) jours** à compter de la conclusion du contrat pour exercer son droit de rétractation, sans avoir à justifier de motif.
 
@@ -443,6 +443,12 @@ Cette obligation perdure pendant toute la durée du contrat et pendant une duré
 32.3. À cette fin, lors de la commande, il sera proposé au Client consommateur souhaitant bénéficier d'une activation immédiate du Service de cocher, par une action positive et distincte de l'acceptation des présentes CGV, une case l'informant qu'il demande l'exécution immédiate du Service et qu'il renonce expressément à son droit de rétractation une fois le Service pleinement exécuté.
 
 32.4. À défaut d'une telle demande expresse, le Service ne sera activé qu'à l'issue du délai de rétractation de quatorze (14) jours. Si le Client exerce son droit de rétractation alors que l'exécution du Service a débuté à sa demande expresse avant l'expiration du délai, il sera redevable, conformément à l'article L221-25 du Code de la consommation, d'un montant proportionnel au Service fourni jusqu'à la communication de sa décision de rétractation.
+
+32.5. **Garantie « satisfait ou remboursé »** : en complément du droit de rétractation, et sans le réduire, LaMeDuSe accorde aux Clients particuliers visés à l'article 32.1 une garantie commerciale de **quatorze (14) jours** à compter de la mise à disposition du Service. Pendant ce délai, le Client peut mettre fin au Service sans motif et obtenir le remboursement intégral des sommes versées pour ce Service, y compris lorsque son exécution a commencé à sa demande. Par dérogation aux articles 32.2 et 32.4 et aux CGP, aucun montant n'est alors dû pour la période d'utilisation.
+
+32.6. Cette garantie s'applique à la première souscription d'un **VPS** ou d'un **hébergement web**, une seule fois par Client. Elle ne couvre pas les noms de domaine enregistrés, les licences de logiciels tiers ni les autres Services, et ne s'applique pas en cas de manquement à l'AUP. **Les Clients professionnels n'en bénéficient pas.** Ces limites ne restreignent en rien le droit légal de rétractation.
+
+32.7. La demande est adressée par écrit à LaMeDuSe avant la fin du délai de quatorze (14) jours. Le remboursement est effectué dans les quatorze (14) jours suivant sa réception, par le moyen de paiement utilisé lors de la commande. Il appartient au Client de récupérer ses Données avant sa demande, le Service étant supprimé à la suite de celle-ci.
 
 ---
 
@@ -505,5 +511,5 @@ Toute réclamation relative aux Services doit être adressée par écrit à l'ad
 
 *Document établi par LaMeDuSe SAS : SIREN 915 248 579 : 231 rue Saint-Honoré, 75001 Paris.*
 
-*Dernière mise à jour : 6 novembre 2026*
+*Dernière mise à jour : 23 décembre 2026*
 
