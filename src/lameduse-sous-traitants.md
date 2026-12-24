@@ -4,7 +4,7 @@
 
 *Complément à l'Accord de Traitement des Données (DPA) et aux Conditions Générales de Vente*
 
-*Dernière mise à jour : 16 juillet 2026*
+*Dernière mise à jour : 24 décembre 2026*
 
 ---
 
@@ -33,9 +33,12 @@ Ces tiers interviennent dans la chaîne technique de fourniture des Services et 
 |---|---|
 | **Sous-traitant** | Cloudflare, Inc. |
 | **Rôle** | Protection contre les attaques par déni de service (DDoS), filtrage et proxy du trafic réseau |
-| **Catégories de données concernées** | Données de connexion et de trafic transitant par le service (adresses IP, en-têtes de requêtes, métadonnées réseau) |
+| **Périmètre** | Sites internet de LaMeDuSe, console client, passerelle du produit Neomeduse et applications publiées par LaMeDuSe sous le domaine lameduse.eu |
+| **Catégories de données concernées** | Données de connexion et de trafic transitant par les services du périmètre ci-dessus (adresses IP, en-têtes de requêtes, métadonnées réseau) |
 | **Localisation du traitement** | Réseau mondial ; société établie aux États-Unis |
 | **Mécanisme de transfert hors UE/EEE** | Clauses contractuelles types (CCT) et adhésion au Data Privacy Framework UE-États-Unis, dans les conditions du Chapitre V du RGPD |
+
+Le recours à Cloudflare n'est pas imposé au Client pour ses propres Services d'hébergement : les serveurs du Client ne sont pas placés derrière Cloudflare, sauf choix du Client.
 
 ### 1.2. Transit IP et connectivité réseau (FTTO)
 
@@ -85,4 +88,4 @@ Toute demande relative à la présente liste ou à l'exercice des droits en mati
 
 *Document établi par LaMeDuSe SAS : SIREN 915 248 579 : 231 rue Saint-Honoré, 75001 Paris.*
 
-*Dernière mise à jour : 16 juillet 2026*
+*Dernière mise à jour : 24 décembre 2026*
